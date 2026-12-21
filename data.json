@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:51+01:00",
+ "updated": "2026-12-22T00:00+01:00",
  "sources": "foot-direct.com, page de l'équipe du PSG (mise à jour automatique).",
  "rank": 1,
  "matches": [
@@ -218,6 +218,14 @@
    "PSG",
    "",
    "Ligue 1"
+  ],
+  [
+   "2027-01-09",
+   "20:00",
+   "Concarneau",
+   "PSG",
+   "",
+   "Coupe de France · 16èmes de finale"
   ],
   [
    "2027-01-16",
@@ -682,7 +690,8 @@
   "5565649444852438302": "Supercoupe d'Europe",
   "8398940519247899857": "Amical",
   "1039290947979178409": "Amical",
-  "4913419416551196320": "Coupe intercontinentale de la FIFA"
+  "4913419416551196320": "Coupe intercontinentale de la FIFA",
+  "2561665754397013857": "Coupe de France · 16èmes de finale"
  },
  "standings_ucl": [
   [
